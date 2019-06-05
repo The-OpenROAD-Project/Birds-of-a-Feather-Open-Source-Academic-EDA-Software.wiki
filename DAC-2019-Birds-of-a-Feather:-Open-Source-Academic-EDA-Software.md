@@ -10,16 +10,16 @@ Welcome to the Birds-of-a-Feather-Open-Source-Academic-EDA-Software wiki!
 
 Rafael Trapani Possignolo (UCSC), “LGraph 0.2” [(link)](https://github.com/The-OpenROAD-Project/Birds-of-a-Feather-Open-Source-Academic-EDA-Software/blob/master/lgraph.pptx)
 
-David Pan (UT Austin), “MAGICAL” (link)
+David Pan (UT Austin), “MAGICAL” [(link)](https://github.com/The-OpenROAD-Project/Birds-of-a-Feather-Open-Source-Academic-EDA-Software/blob/master/20190605_OpenSourceBoF_DavidPan.pptx)
 
-Walter Launeto (Univ. of Utah), “LSOracle: A Learning-Based Oracle for Automatic Logic Optimization” (link)
+Walter Launeto (Univ. of Utah), “LSOracle: A Learning-Based Oracle for Automatic Logic Optimization” [(link)](https://github.com/The-OpenROAD-Project/Birds-of-a-Feather-Open-Source-Academic-EDA-Software/blob/master/LSOracle-Birds-of-a-feather.ppt)
 
-Ulf Schlichtmann (Technical University of Munich), “ETISS-ML (Extendable Translation Instruction Set Simulator - Multi-Level)” (link)
+Ulf Schlichtmann (Technical University of Munich), “ETISS-ML (Extendable Translation Instruction Set Simulator - Multi-Level)” [(link)](https://github.com/The-OpenROAD-Project/Birds-of-a-Feather-Open-Source-Academic-EDA-Software/blob/master/2019_06_TUM_ETISS_DAC.pptx)
 
-Iris Hui-Rui-Ru Jiang (National Taiwan Univ.), “DATC Open Design Flow 3.0” (link)
+Iris Hui-Rui-Ru Jiang (National Taiwan Univ.), “DATC Open Design Flow 3.0” [(link)](https://github.com/The-OpenROAD-Project/Birds-of-a-Feather-Open-Source-Academic-EDA-Software/blob/master/DATC_Birds_DAC19.pptx)
 
 Yanzhi Wang (Northeastern Univ.), “IDE Integration of Superconducting Electronic CAD Tools” (link)
 
-Heinz Riener (EPEL), “EPFL logic synthesis libraries” (link)
+Heinz Riener (EPEL), “EPFL logic synthesis libraries” [(link)](https://github.com/The-OpenROAD-Project/Birds-of-a-Feather-Open-Source-Academic-EDA-Software/blob/master/2019_BoF_OpenEDA.pptx)
 
 Kerim Kalafala (IBM), “” (link)
