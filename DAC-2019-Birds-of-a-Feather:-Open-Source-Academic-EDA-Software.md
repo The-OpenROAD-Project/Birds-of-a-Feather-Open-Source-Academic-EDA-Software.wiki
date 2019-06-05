@@ -2,6 +2,9 @@ Welcome to the Birds-of-a-Feather-Open-Source-Academic-EDA-Software wiki!
 
 ![](https://github.com/The-OpenROAD-Project/Birds-of-a-Feather-Open-Source-Academic-EDA-Software/blob/master/title.JPG)
 ![](https://github.com/The-OpenROAD-Project/Birds-of-a-Feather-Open-Source-Academic-EDA-Software/blob/master/agenda.JPG)
+![](https://github.com/The-OpenROAD-Project/Birds-of-a-Feather-Open-Source-Academic-EDA-Software/blob/master/Picture1.PNG)
+![](https://github.com/The-OpenROAD-Project/Birds-of-a-Feather-Open-Source-Academic-EDA-Software/blob/master/Picture2.PNG)
+![](https://github.com/The-OpenROAD-Project/Birds-of-a-Feather-Open-Source-Academic-EDA-Software/blob/master/Picture3.PNG)
 
 Please find the updates from the comminity in this meeting.
 
