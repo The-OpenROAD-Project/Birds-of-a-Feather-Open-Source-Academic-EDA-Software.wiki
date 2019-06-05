@@ -8,9 +8,9 @@ Welcome to the Birds-of-a-Feather-Open-Source-Academic-EDA-Software wiki!
 
 ## Updates from the community in this meeting
 
-Rafael Trapani Possignolo (UCSC), “LGraph 0.2” [(link)](https://github.com/The-OpenROAD-Project/Birds-of-a-Feather-Open-Source-Academic-EDA-Software/blob/master/lgraph.pptx)
+Rafael Trapani Possignolo (UCSC), “LGraph 0.2: Live Graph infrastructure for multi-language synthesis and simulation” [(link)](https://github.com/The-OpenROAD-Project/Birds-of-a-Feather-Open-Source-Academic-EDA-Software/blob/master/lgraph.pptx)
 
-David Pan (UT Austin), “MAGICAL” [(link)](https://github.com/The-OpenROAD-Project/Birds-of-a-Feather-Open-Source-Academic-EDA-Software/blob/master/20190605_OpenSourceBoF_DavidPan.pptx)
+David Pan (UT Austin), “MAGICAL: Machine Generated Analog IC Layout” [(link)](https://github.com/The-OpenROAD-Project/Birds-of-a-Feather-Open-Source-Academic-EDA-Software/blob/master/20190605_OpenSourceBoF_DavidPan.pptx)
 
 Walter Launeto (Univ. of Utah), “LSOracle: A Learning-Based Oracle for Automatic Logic Optimization” [(link)](https://github.com/The-OpenROAD-Project/Birds-of-a-Feather-Open-Source-Academic-EDA-Software/blob/master/LSOracle-Birds-of-a-feather.ppt)
 
