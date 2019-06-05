@@ -6,7 +6,7 @@ Welcome to the Birds-of-a-Feather-Open-Source-Academic-EDA-Software wiki!
 ![](https://github.com/The-OpenROAD-Project/Birds-of-a-Feather-Open-Source-Academic-EDA-Software/blob/master/Picture2.png)
 ![](https://github.com/The-OpenROAD-Project/Birds-of-a-Feather-Open-Source-Academic-EDA-Software/blob/master/Picture3.png)
 
-## Please find the updates from the comminity in this meeting.
+## Updates from the community in this meeting
 
 Rafael Trapani Possignolo (UCSC), “LGraph 0.2” [(link)](https://github.com/The-OpenROAD-Project/Birds-of-a-Feather-Open-Source-Academic-EDA-Software/blob/master/lgraph.pptx)
 
