@@ -5,6 +5,8 @@ Welcome to the Birds-of-a-Feather-Open-Source-Academic-EDA-Software wiki!
 
 SLIDE DECK from today [(link)](https://drive.google.com/open?id=1LjVcjY-lMJ3btzToXhdrkCVUU6_9KetB)
 
+List of Attendees / Emails [(link)](https://docs.google.com/spreadsheets/d/1xsJCMNce96xrjDe2dnrT6XjZoYOx_bZhAr43yJq6x5o/edit?usp=sharing)
+
 Please find "the atlas of academic contest winners and developed open source tools (RTL-to-GDS)" if you are interested. [(link)](https://github.com/The-OpenROAD-Project/Academic-Open-Source-Tool-and-Contest-Winners/wiki/Academic-Open-Source-Tool-and-Contest-Winner-Stats)
 
 ## DAC 2018 Birds-of-a-Feather: Open-Source Academic EDA Software 
