@@ -1,7 +1,7 @@
 Welcome to the Birds-of-a-Feather-Open-Source-Academic-EDA-Software wiki!
 
 ![](https://github.com/The-OpenROAD-Project/Birds-of-a-Feather-Open-Source-Academic-EDA-Software/blob/master/title.JPG)
-![](https://github.com/The-OpenROAD-Project/Birds-of-a-Feather-Open-Source-Academic-EDA-Software/blob/master/agenda.JPG)
+![](https://github.com/The-OpenROAD-Project/Birds-of-a-Feather-Open-Source-Academic-EDA-Software/blob/master/agenda.PNG)
 
 SLIDE DECK from today [(link)](https://drive.google.com/open?id=1-HDJfIPuaAs-eul3WjOpn9b1hA8tlkeW)
 
