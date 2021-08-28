@@ -21,9 +21,13 @@ Inventory of RTL-to-GDS OPEN SOURCE Codes [(link)](https://drive.google.com/open
 More collections of open-source EDA tools and designs"
 
 1) Awesome Lists contain a large amount of open-source EDA software and designs [(https://github.com/topics/awesome)](https://github.com/topics/awesome)
-Examples:\
-https://github.com/hdl/awesome\
-https://github.com/drom/awesome-hdl\
+
+Examples:
+
+https://github.com/hdl/awesome
+
+https://github.com/drom/awesome-hdl
+
 https://github.com/fukatani/awesome-hdl\
 https://github.com/VHDL/awesome-vhdl\
 https://github.com/troyguo/awesome-dv\
