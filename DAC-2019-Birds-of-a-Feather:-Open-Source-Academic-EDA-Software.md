@@ -18,9 +18,9 @@ Inventory of RTL-to-GDS OPEN SOURCE Codes [(link)](https://drive.google.com/open
 
 ## Update on 08/28/2021
 
-More collections of open-source EDA tools and designs"
+More collections of open-source EDA tools and designs
 
-1) Awesome Lists contain a large amount of open-source EDA software and designs [(https://github.com/topics/awesome)](https://github.com/topics/awesome)
+1) "Awesome Lists" contain a large amount of open-source EDA software and designs https://github.com/topics/awesome
 
 Examples:
 
@@ -28,22 +28,38 @@ https://github.com/hdl/awesome
 
 https://github.com/drom/awesome-hdl
 
-https://github.com/fukatani/awesome-hdl\
-https://github.com/VHDL/awesome-vhdl\
-https://github.com/troyguo/awesome-dv\
-https://github.com/ben-marshall/awesome-open-hardware-verification\
-https://github.com/clin99/awesome-eda\
-https://github.com/TM90/awesome-hwd-tools\
-https://github.com/kitspace/awesome-electronics\
-https://github.com/Vitorian/awesome-fpga\
-https://github.com/kelu124/awesome-latticeFPGAs\
-https://github.com/iDoka/awesome-fpga-boards\
+https://github.com/fukatani/awesome-hdl
 
-2) Other potential resources \
-https://github.com/hdl/packages\
-https://hdl.github.io/containers\
-https://bit.ly/unai-eda-megadoc\
-https://j.mp/openfpga-diagram\
-https://j.mp/openeda-diagram\
-https://umarcor.github.io/osvb/\
-https://larsasplund.github.io/github-facts/\
+https://github.com/VHDL/awesome-vhdl
+
+https://github.com/troyguo/awesome-dv
+
+https://github.com/ben-marshall/awesome-open-hardware-verification
+
+https://github.com/clin99/awesome-eda
+
+https://github.com/TM90/awesome-hwd-tools
+
+https://github.com/kitspace/awesome-electronics
+
+https://github.com/Vitorian/awesome-fpga
+
+https://github.com/kelu124/awesome-latticeFPGAs
+
+https://github.com/iDoka/awesome-fpga-boards
+
+2) Other potential resources
+
+https://github.com/hdl/packages
+
+https://hdl.github.io/containers
+
+https://bit.ly/unai-eda-megadoc
+
+https://j.mp/openfpga-diagram
+
+https://j.mp/openeda-diagram
+
+https://umarcor.github.io/osvb
+
+https://larsasplund.github.io/github-facts
